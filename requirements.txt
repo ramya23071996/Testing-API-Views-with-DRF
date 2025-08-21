@@ -1,0 +1,5 @@
+# requirements.txt
+Django>=4.0
+djangorestframework
+gunicorn
+psycopg2-binary
